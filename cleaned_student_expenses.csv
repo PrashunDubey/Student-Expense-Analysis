@@ -1,0 +1,101 @@
+Transaction_ID,Date,Student_ID,Student_Name,Category,Description,Amount_INR,Payment_Mode,Month
+TXN0025,2026-01-02,STU015,Ira,Accommodation,Accommodation expense,1948,UPI,2026-01
+TXN0077,2026-01-03,STU002,Vivaan,Entertainment,Entertainment expense,518,Cash,2026-01
+TXN0080,2026-01-03,STU013,Aadhya,Food,Food expense,232,Debit Card,2026-01
+TXN0038,2026-01-04,STU008,Ishaan,Books & Stationery,Books & Stationery expense,67,UPI,2026-01
+TXN0036,2026-01-04,STU015,Ira,Entertainment,Entertainment expense,509,Cash,2026-01
+TXN0090,2026-01-04,STU003,Aditya,Accommodation,Accommodation expense,3594,Cash,2026-01
+TXN0040,2026-01-04,STU008,Ishaan,Entertainment,Entertainment expense,262,Debit Card,2026-01
+TXN0008,2026-01-06,STU009,Myra,Entertainment,Entertainment expense,801,Cash,2026-01
+TXN0071,2026-01-08,STU008,Ishaan,Entertainment,Entertainment expense,487,UPI,2026-01
+TXN0072,2026-01-08,STU009,Myra,Travel,Travel expense,92,Debit Card,2026-01
+TXN0052,2026-01-08,STU007,Arjun,Personal Care,Personal Care expense,635,Debit Card,2026-01
+TXN0035,2026-01-09,STU016,Shaurya,Mobile & Internet,Mobile & Internet expense,215,Cash,2026-01
+TXN0006,2026-01-10,STU013,Aadhya,Food,Food expense,328,UPI,2026-01
+TXN0063,2026-01-11,STU004,Ananya,Food,Food expense,342,Cash,2026-01
+TXN0078,2026-01-11,STU005,Diya,Food,Food expense,489,UPI,2026-01
+TXN0002,2026-01-12,STU011,Saanvi,Accommodation,Accommodation expense,4479,Cash,2026-01
+TXN0030,2026-01-12,STU018,Sai,Mobile & Internet,Mobile & Internet expense,306,Cash,2026-01
+TXN0007,2026-01-12,STU008,Ishaan,Food,Food expense,179,Cash,2026-01
+TXN0037,2026-01-13,STU006,Riya,Travel,Travel expense,43,Cash,2026-01
+TXN0060,2026-01-13,STU008,Ishaan,Food,Food expense,430,Cash,2026-01
+TXN0091,2026-01-14,STU011,Saanvi,Books & Stationery,Books & Stationery expense,1121,Debit Card,2026-01
+TXN0034,2026-01-16,STU013,Aadhya,Books & Stationery,Books & Stationery expense,106,UPI,2026-01
+TXN0053,2026-01-16,STU008,Ishaan,Travel,Travel expense,338,Cash,2026-01
+TXN0022,2026-01-19,STU018,Sai,Personal Care,Personal Care expense,451,Cash,2026-01
+TXN0081,2026-01-23,STU018,Sai,Personal Care,Personal Care expense,425,Debit Card,2026-01
+TXN0039,2026-01-24,STU002,Vivaan,Travel,Travel expense,300,Cash,2026-01
+TXN0057,2026-01-24,STU012,Reyansh,Accommodation,Accommodation expense,4739,Debit Card,2026-01
+TXN0029,2026-01-25,STU015,Ira,Food,Food expense,482,UPI,2026-01
+TXN0012,2026-01-26,STU018,Sai,Travel,Travel expense,154,Debit Card,2026-01
+TXN0073,2026-01-27,STU001,Aarav,Food,Food expense,97,Debit Card,2026-01
+TXN0023,2026-01-28,STU018,Sai,Accommodation,Accommodation expense,5631,Cash,2026-01
+TXN0087,2026-01-28,STU007,Arjun,Accommodation,Accommodation expense,4884,UPI,2026-01
+TXN0070,2026-01-28,STU020,Anika,Food,Food expense,86,Debit Card,2026-01
+TXN0076,2026-01-31,STU017,Kiara,Books & Stationery,Books & Stationery expense,1173,UPI,2026-01
+TXN0044,2026-01-31,STU010,Krishna,Accommodation,Accommodation expense,3885,UPI,2026-01
+TXN0079,2026-02-01,STU011,Saanvi,Food,Food expense,482,Cash,2026-02
+TXN0058,2026-02-02,STU014,Vihaan,Food,Food expense,453,Cash,2026-02
+TXN0097,2026-02-02,STU003,Aditya,Food,Food expense,71,Cash,2026-02
+TXN0045,2026-02-03,STU012,Reyansh,Food,Food expense,89,UPI,2026-02
+TXN0075,2026-02-03,STU012,Reyansh,Personal Care,Personal Care expense,172,Debit Card,2026-02
+TXN0001,2026-02-04,STU007,Arjun,Travel,Travel expense,279,Cash,2026-02
+TXN0086,2026-02-05,STU019,Pari,Personal Care,Personal Care expense,211,Cash,2026-02
+TXN0055,2026-02-05,STU017,Kiara,Mobile & Internet,Mobile & Internet expense,604,Cash,2026-02
+TXN0024,2026-02-06,STU006,Riya,Mobile & Internet,Mobile & Internet expense,700,UPI,2026-02
+TXN0021,2026-02-08,STU005,Diya,Mobile & Internet,Mobile & Internet expense,376,UPI,2026-02
+TXN0096,2026-02-08,STU001,Aarav,Books & Stationery,Books & Stationery expense,1041,Cash,2026-02
+TXN0050,2026-02-09,STU003,Aditya,Food,Food expense,407,UPI,2026-02
+TXN0015,2026-02-10,STU005,Diya,Mobile & Internet,Mobile & Internet expense,632,Cash,2026-02
+TXN0004,2026-02-11,STU017,Kiara,Entertainment,Entertainment expense,610,Cash,2026-02
+TXN0048,2026-02-12,STU013,Aadhya,Food,Food expense,460,Cash,2026-02
+TXN0014,2026-02-12,STU017,Kiara,Food,Food expense,365,UPI,2026-02
+TXN0088,2026-02-14,STU010,Krishna,Travel,Travel expense,326,UPI,2026-02
+TXN0082,2026-02-16,STU013,Aadhya,Food,Food expense,128,Debit Card,2026-02
+TXN0017,2026-02-16,STU007,Arjun,Travel,Travel expense,142,UPI,2026-02
+TXN0074,2026-02-16,STU018,Sai,Food,Food expense,312,Debit Card,2026-02
+TXN0100,2026-02-16,STU005,Diya,Food,Food expense,132,UPI,2026-02
+TXN0056,2026-02-18,STU015,Ira,Books & Stationery,Books & Stationery expense,809,Debit Card,2026-02
+TXN0064,2026-02-19,STU014,Vihaan,Travel,Travel expense,234,UPI,2026-02
+TXN0059,2026-02-20,STU016,Shaurya,Travel,Travel expense,244,Cash,2026-02
+TXN0062,2026-02-21,STU008,Ishaan,Travel,Travel expense,81,UPI,2026-02
+TXN0003,2026-02-21,STU018,Sai,Food,Food expense,356,Debit Card,2026-02
+TXN0099,2026-02-21,STU008,Ishaan,Food,Food expense,156,Cash,2026-02
+TXN0089,2026-02-21,STU011,Saanvi,Other,Other expense,306,Cash,2026-02
+TXN0043,2026-02-27,STU016,Shaurya,Books & Stationery,Books & Stationery expense,1100,Cash,2026-02
+TXN0018,2026-02-27,STU002,Vivaan,Entertainment,Entertainment expense,701,Debit Card,2026-02
+TXN0026,2026-02-28,STU005,Diya,Books & Stationery,Books & Stationery expense,636,UPI,2026-02
+TXN0011,2026-03-01,STU019,Pari,Accommodation,Accommodation expense,4033,UPI,2026-03
+TXN0067,2026-03-01,STU007,Arjun,Accommodation,Accommodation expense,6812,UPI,2026-03
+TXN0085,2026-03-02,STU002,Vivaan,Accommodation,Accommodation expense,3901,Debit Card,2026-03
+TXN0061,2026-03-04,STU018,Sai,Travel,Travel expense,21,Debit Card,2026-03
+TXN0092,2026-03-04,STU003,Aditya,Personal Care,Personal Care expense,76,UPI,2026-03
+TXN0047,2026-03-05,STU013,Aadhya,Food,Food expense,464,Cash,2026-03
+TXN0013,2026-03-05,STU004,Ananya,Food,Food expense,58,UPI,2026-03
+TXN0098,2026-03-05,STU019,Pari,Entertainment,Entertainment expense,794,UPI,2026-03
+TXN0010,2026-03-07,STU002,Vivaan,Books & Stationery,Books & Stationery expense,921,Cash,2026-03
+TXN0031,2026-03-07,STU005,Diya,Food,Food expense,284,Debit Card,2026-03
+TXN0049,2026-03-08,STU005,Diya,Other,Other expense,865,Cash,2026-03
+TXN0041,2026-03-08,STU008,Ishaan,Travel,Travel expense,184,UPI,2026-03
+TXN0068,2026-03-10,STU018,Sai,Mobile & Internet,Mobile & Internet expense,722,Debit Card,2026-03
+TXN0095,2026-03-11,STU005,Diya,Entertainment,Entertainment expense,774,UPI,2026-03
+TXN0033,2026-03-11,STU009,Myra,Books & Stationery,Books & Stationery expense,51,UPI,2026-03
+TXN0019,2026-03-11,STU014,Vihaan,Travel,Travel expense,61,Debit Card,2026-03
+TXN0005,2026-03-12,STU019,Pari,Food,Food expense,325,Debit Card,2026-03
+TXN0051,2026-03-13,STU015,Ira,Food,Food expense,386,Cash,2026-03
+TXN0084,2026-03-13,STU006,Riya,Other,Other expense,533,Debit Card,2026-03
+TXN0016,2026-03-14,STU005,Diya,Personal Care,Personal Care expense,688,Debit Card,2026-03
+TXN0032,2026-03-17,STU007,Arjun,Accommodation,Accommodation expense,4119,Cash,2026-03
+TXN0094,2026-03-22,STU002,Vivaan,Mobile & Internet,Mobile & Internet expense,569,Debit Card,2026-03
+TXN0065,2026-03-22,STU001,Aarav,Books & Stationery,Books & Stationery expense,521,UPI,2026-03
+TXN0083,2026-03-23,STU020,Anika,Travel,Travel expense,244,Debit Card,2026-03
+TXN0046,2026-03-25,STU002,Vivaan,Other,Other expense,918,Debit Card,2026-03
+TXN0066,2026-03-26,STU001,Aarav,Mobile & Internet,Mobile & Internet expense,622,Debit Card,2026-03
+TXN0028,2026-03-27,STU018,Sai,Accommodation,Accommodation expense,3419,Cash,2026-03
+TXN0054,2026-03-28,STU019,Pari,Personal Care,Personal Care expense,301,UPI,2026-03
+TXN0093,2026-03-28,STU015,Ira,Books & Stationery,Books & Stationery expense,275,Debit Card,2026-03
+TXN0042,2026-03-30,STU003,Aditya,Accommodation,Accommodation expense,5527,Debit Card,2026-03
+TXN0009,2026-03-30,STU002,Vivaan,Entertainment,Entertainment expense,763,Debit Card,2026-03
+TXN0020,2026-03-31,STU005,Diya,Travel,Travel expense,324,Cash,2026-03
+TXN0027,2026-03-31,STU014,Vihaan,Entertainment,Entertainment expense,873,Debit Card,2026-03
+TXN0069,2026-03-31,STU007,Arjun,Accommodation,Accommodation expense,1452,Cash,2026-03
